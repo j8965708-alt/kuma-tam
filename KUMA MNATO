@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="sw">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UtamPlay Video App</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #121212;
+            color: #ffffff;
+            margin: 0;
+            padding: 0;
+            text-align: center;
+        }
+        header {
+            padding: 20px;
+            background-color: #1f1f1f;
+        }
+        .container {
+            max-width: 900px;
+            margin: auto;
+            padding: 20px;
+        }
+        .video {
+            margin: 20px 0;
+            position: relative;
+        }
+        video {
+            width: 100%;
+            border-radius: 10px;
+            display: block;
+        }
+        h2 {
+            margin-bottom: 10px;
+        }
+        .link-overlay {
+            position: absolute;
+            bottom: 25px;
+            left: 50%;
+            transform: translateX(-50%);
+            z-index: 2;
+            background-color: #ff5722;
+            color: white;
+            padding: 10px 24px;
+            border-radius: 5px;
+            text-decoration: none;
+            opacity: 0.93;
+            font-weight: bold;
+            font-size: 18px;
+            transition: background 0.2s;
+        }
+        .link-overlay:hover {
+            background-color: #e64a19;
+            opacity: 1;
+        }
+        footer {
+            padding: 20px;
+            background-color: #1f1f1f;
+            margin-top: 40px;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+<header>
+    <h1>UtamPlay</h1>
+    <p>KAMA UNATAKA KUMA BONYEZA</p>
+</header>
+<div class="container">
+    <div class="video">
+        <h2>Video 1</h2>
+        <video controls>
+            <source src="https://cdn77-pic.xvideos-cdn.com/videos/videopreview/0d/5e/fd/0d5efde025612eb4cc0b4054b5da7c7f_169.mp4" type="video/mp4">
+        </video>
+        <a href="https://cdn77-pic.xvideos-cdn.com/videos/videopreview/0d/5e/fd/0d5efde025612eb4cc0b4054b5da7c7f_169.mp4" class="link-overlay" target="_blank">bonyeza hapa</a>
+    </div>
+    <div class="video">
+        <h2>Video 2</h2>
+        <video controls>
+            <source src="https://cdn77-pic.xvideos-cdn.com/videos/videopreview/e7/19/86/e71986bd5af5f36f64decba809c27663_169.mp4" type="video/mp4">
+        </video>
+        <a href="https://cdn77-pic.xvideos-cdn.com/videos/videopreview/e7/19/86/e71986bd5af5f36f64decba809c27663_169.mp4" class="link-overlay" target="_blank">bonyeza hapa</a>
+    </div>
+    <div class="video">
+        <h2>Video 3</h2>
+        <video controls>
+            <source src="https://cdn77-pic.xvideos-cdn.com/videos/videopreview/a5/77/1d/a5771d5144e788f4df21b6694395a38d_169.mp4" type="video/mp4">
+        </video>
+        <a href="https://cdn77-pic.xvideos-cdn.com/videos/videopreview/a5/77/1d/a5771d5144e788f4df21b6694395a38d_169.mp4" class="link-overlay" target="_blank">bonyeza hapa</a>
+    </div>
+    <div class="video">
+        <h2>Video 4</h2>
+        <video controls>
+            <source src="https://cdn77-pic.xvideos-cdn.com/videos/videopreview/0e/6e/f9/0e6ef969cd8e9206f4a622ad45ed4e33_169.mp4" type="video/mp4">
+        </video>
+        <a href="https://cdn77-pic.xvideos-cdn.com/videos/videopreview/0e/6e/f9/0e6ef969cd8e9206f4a622ad45ed4e33_169.mp4" class="link-overlay" target="_blank">bonyeza hapa</a>
+    </div>
+    <div class="video">
+        <h2>Video 5</h2>
+        <video controls>
+            <source src="https://cdn77-pic.xvideos-cdn.com/videos/videopreview/97/92/95/9792958d3809a4400b8421878421a615_169.mp4" type="video/mp4">
+        </video>
+        <a href="https://cdn77-pic.xvideos-cdn.com/videos/videopreview/97/92/95/9792958d3809a4400b8421878421a615_169.mp4" class="link-overlay" target="_blank">bonyeza hapa</a>
+    </div>
+    <div class="video">
+        <h2>Video 6</h2>
+        <video controls>
+            <source src="https://cdn77-pic.xvideos-cdn.com/videos/videopreview/fb/75/fa/fb75faf264f909934f9878bac210367c_169.mp4" type="video/mp4">
+        </video>
+        <a href="https://cdn77-pic.xvideos-cdn.com/videos/videopreview/fb/75/fa/fb75faf264f909934f9878bac210367c_169.mp4" class="link-overlay" target="_blank">bonyeza hapa</a>
+    </div>
+    <div class="video">
+        <h2>Video 7</h2>
+        <video controls>
+            <source src="https://cdn77-pic.xvideos-cdn.com/videos/videopreview/a5/77/1d/a5771d5144e788f4df21b6694395a38d_169.mp4" type="video/mp4">
+        </video>
+        <a href="https://cdn77-pic.xvideos-cdn.com/videos/videopreview/a5/77/1d/a5771d5144e788f4df21b6694395a38d_169.mp4" class="link-overlay" target="_blank">bonyeza hapa</a>
+    </div>
+    <div class="video">
+        <h2>Video 8</h2>
+        <video controls>
+            <source src="https://cdn77-pic.xvideos-cdn.com/videos/videopreview/9a/e7/8a/9ae78a7473e8377d6a9d6db284c48ff2_169.mp4" type="video/mp4">
+        </video>
+        <a href="https://cdn77-pic.xvideos-cdn.com/videos/videopreview/9a/e7/8a/9ae78a7473e8377d6a9d6db284c48ff2_169.mp4" class="link-overlay" target="_blank">bonyeza hapa</a>
+    </div>
+    <div class="video">
+        <h2>Video 9</h2>
+        <video controls>
+            <source src="https://cdn77-pic.xvideos-cdn.com/videos/videopreview/4c/41/cb/4c41cb5f096a34728855a8b4edd0cb7d_169.mp4" type="video/mp4">
+        </video>
+        <a href="https://cdn77-pic.xvideos-cdn.com/videos/videopreview/4c/41/cb/4c41cb5f096a34728855a8b4edd0cb7d_169.mp4" class="link-overlay" target="_blank">bonyeza hapa</a>
+    </div>
+</div>
+<footer>
+    © UtamPlay 
+</footer>
+</body>
+</html>
